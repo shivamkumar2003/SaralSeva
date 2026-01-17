@@ -1,0 +1,288 @@
+<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<div align="center"><img src="S.png" style="width: 220px; height: 220px;"  alt="SaralSeva Logo" /></div>
+
+<h1 align="center">SARALSEVA</h1>
+
+
+
+
+<!-- Add Table of Content -->
+
+<!-- Rest of existing content continues... -->
+
+<h2 id="overview">🔍 Overview</h2>
+
+> **SaralSeva** is a web-based full stack application designed to streamline the application and grievance resolution process for rural government schemes. This platform offers user-friendly features for users to apply for schemes, track their progress, and receive updates, as well as powerful tools for administrators and employees to manage scheme applications, monitor performance, and communicate effectively.
+
+
+
+<h2 id="vision"> 🇮🇳 The Vision: Digitising Governance at the Gram Panchayat Level </h2>
+
+SaralSeva strengthens grassroots governance to build a more inclusive and transparent Digital India:
+
+- 🌐 24/7 digital access to services — fewer in-person visits
+- 🔎 End‑to‑end tracking with unique IDs for trust and accountability
+- ⚙️ Automated workflows to reduce delays and speed up delivery
+- 📚 Centralised scheme information that empowers citizens
+- 👥 Clear roles for staff and structured grievance redressal
+
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2 id="why-saralseva">🤔 Why SaralSeva?</h2>
+
+SaralSeva is built to make governance accessible, transparent, and efficient for everyone:
+
+- 🧭 One-stop platform: apply for schemes, file grievances, and track updates in one place
+- 🔍 Full transparency: real-time status, clear next steps, and notifications at each stage
+- ⚙️ Streamlined processing: automated workflows reduce manual delays and errors
+- 🛡️ Secure by design: role-based access, auditable actions, and safe data handling
+- 📱 Citizen-first experience: simple forms, PDF receipts, and multilingual-ready UI
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2 id="mission">🎯 Mission</h2>
+
+Our mission is to make essential public services simple, transparent, and accessible for every citizen:
+
+- 🚪 Accessibility first: 24/7 digital access to schemes and grievance services
+- 🔎 Transparency by design: end-to-end tracking and clear status at each stage
+- ⚙️ Efficiency at scale: automated, auditable workflows that reduce delays
+- 🤝 Citizen empowerment: clear guidance, easy applications, and timely updates
+- 🛡️ Reliability: secure data handling and role-based access for admins/employees
+
+<h2 id="demo">🚀 Live Demo</h2>
+
+Experience SaralSeva live here:
+👉 [![**SaralSeva**](https://img.shields.io/badge/View-Live%20Demo-orange?style=for-the-badge)](https://saralseva.vercel.app/)
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+
+
+<h2 id="screenshots"> 📸 Screenshots </h2>
+
+<div align="center"><img src="App.png"/></div>
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2 id="key-features">🌟 Key Features</h2>
+
+SaralSeva is built on a robust three-tier architecture, providing distinct, secure, and feature-rich portals for each user role.
+
+### 👤 **Citizen Portal**
+
+- 🔐 **User Registration & Authentication**: Secure registration and login system with JWT and OTP verification via Twilio.
+- 📝 **Scheme & Grievance Applications**: Users can easily apply for government schemes and submit grievances through intuitive forms.
+- ⏱️ **Real-time Status Tracking**: Users can track the progress of their applications and grievances with a unique ID.
+- 📊 **Personalised Dashboard**: A central place for users to view their application history and manage their profile.
+- 📄 **PDF Downloads**: Users can download their applications as PDFs via `jsPDF` for their records.
+
+### 🧑‍💼 **Employee Portal**
+
+- 📋 **Task-Oriented Dashboard**: A clear view of all assigned scheme applications (tickets) and grievances.
+- 🛠️ **Application Processing**: Tools to review applications, verify documents, and update statuses.
+- 📈 **Performance Insights**: Admins can track and visualise employee performance data.
+- 🔒💬 **Secure Messaging**: Internal chat system for communication with the admin.
+
+### 🛡️ **Admin Portal**
+
+- 📊 **Comprehensive Dashboard**: A high-level overview of all platform activity, including application statistics and employee performance.
+- 🗂️ **Scheme Management**: Full control to add, update, and manage all available government schemes.
+- 🤖 **Automated Ticket Assignment**: Fair distribution of applications among employees.
+- ✅ **Final Approval Authority**: Power to give the final approval or rejection for all applications.
+- 📢 **Broadcast Announcements**: Create and display important updates for all citizens.
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2 id="technologies-used"> 🛠️ Technologies Used</h2>
+
+### Frontend
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+![ShadCN](https://img.shields.io/badge/ShadCN-FED7D7?style=for-the-badge)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+### Backend
+
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
+![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=JSON%20web%20tokens&logoColor=white)
+![bcrypt](https://img.shields.io/badge/bcrypt-00C7B7?style=for-the-badge)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=twilio&logoColor=white)
+![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
+![Render](https://img.shields.io/badge/Render-0099FF?style=for-the-badge&logo=render&logoColor=white)
+
+### DevOps & Automation
+
+![Dependabot](https://img.shields.io/badge/Dependabot-025E8C?style=for-the-badge&logo=dependabot&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
+
+ 
+
+<h2 id="automated-dependency-management">🤖 Automated Dependency Management</h2>
+
+SaralSeva uses **GitHub Dependabot** for automated dependency updates and security vulnerability management:
+
+- 🔒 **Automatic security updates** - Immediate PRs for vulnerabilities
+- 📅 **Weekly dependency updates** - Scheduled maintenance every Monday
+- 🎯 **Smart grouping** - Related updates bundled together to reduce PR noise
+- 🏷️ **Auto-labeling** - Organized by module and update type
+- ⚡ **Zero maintenance** - Works automatically in the background
+
+[📖 Learn more about our Dependabot setup](./DEPENDABOT.md)
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%"> 
+
+<h2 id="flowchart">🧭 Project Flowchart</h2>
+
+<div align="center">
+
+```mermaid
+flowchart TD
+  A[Citizen] --> B[Apply for Scheme / File Grievance]
+  B --> C[Employee Review]
+  C -->|Verified| D[Admin Decision]
+  C -->|More Info Needed| B
+  D -->|Approved| E[Notification to Citizen]
+  D -->|Rejected| E
+  E --> F[Track Status / Download PDF]
+```
+
+</div>
+
+<h2 id="installation-setup"> ⚙️ Installation and Setup </h2>
+<h2 id="prerequisites">📋 Prerequisites</h2>
+
+Ensure you have the following installed/configured:
+
+- 🟢 Node.js 18+ and npm
+- 🍃 MongoDB (local or Atlas)
+- 🔐 Environment variables for JWT, MongoDB URL
+- 📧 Optional: Twilio (OTP), Cloudinary (media), Google OAuth Client ID
+
+
+> The project is a monorepo containing four separate applications: `backend`, `user`, `employee`, and `admin`. Each must be set up and run independently.
+
+### Prerequisites
+
+Ensure you have the following installed:
+
+- **Node.js** and **npm**
+- **MongoDB** (local or a cloud instance like MongoDB Atlas)
+
+### 1. Clone the repository:
+
+```bash
+git clone https://github.com/eccentriccoder01/SaralSeva.git
+cd SaralSeva
+```
+
+### 2\. Set up the Backend (`/backend`):
+
+a. Navigate to the backend directory:
+
+```bash
+cd backend
+```
+
+b. Create a `.env` file and add the following environment variables with your credentials:
+
+```env
+PORT=8000
+
+MONGODB_URL=YOUR_MONGODB_CONNECTION_STRING
+JWT_SECRET=YOUR_JWT_SECRET_KEY
+```
+
+Twilio Credentials (I haven't provided my Twilio credentials in the deployment, since it is paid, LOL)
+
+```bash
+TWILIO_ACCOUNT_SID=YOUR_TWILIO_SID
+TWILIO_AUTH_TOKEN=YOUR_TWILIO_AUTH_TOKEN
+TWILIO_PHONE_NUMBER=YOUR_TWILIO_PHONE_NUMBER
+```
+
+Cloudinary Credentials
+
+```bash
+CLOUDINARY_NAME=YOUR_CLOUDINARY_CLOUD_NAME
+CLOUDINARY_API_KEY=YOUR_CLOUDINARY_API_KEY
+CLOUDINARY_SECRET_KEY=YOUR_CLOUDINARY_API_SECRET
+```
+
+Firebase Credentials
+
+```bash
+FIREBASE_API_KEY=YOUR_FIREBASE_API_KEY
+FIREBASE_AUTH_DOMAIN=YOUR_FIREBASE_AUTH_DOMAIN
+FIREBASE_PROJECT_ID=YOUR_FIREBASE_PROJECT_ID
+FIREBASE_STORAGE_BUCKET=YOUR_FIREBASE_STORAGE_BUCKET
+FIREBASE_MESSAGING_SENDER_ID=YOUR_FIREBASE_MESSAGING_SENDER_ID
+FIREBASE_APP_ID=YOUR_FIREBASE_APP_ID
+FIREBASE_MEASUREMENT_ID=YOUR_FIREBASE_MEASUREMENT_ID
+```
+
+Google Cloud Console (Google OAuth Client ID)
+
+1. Application type: Web Application
+2. Authorized JavaScript origins:
+   - http://localhost:5173 (local development)
+   - Any other frontend URI you use
+3. Redirect URIs: Not needed for this setup
+
+```bash
+GOOGLE_CLIENT_ID=YOUR_GOOGLE_OAuth_CLIENT_ID
+```
+
+c. Install dependencies and run the server:
+
+```bash
+npm install
+npm start
+```
+
+### 3\. Set up the Frontends (`/user`, `/employee`, `/admin`):
+
+> **Note:** The following `.env` configuration is **only for the `/user`**:
+
+```bash
+VITE_API_BASE_URL=http://localhost:8000   # URL of your backend
+VITE_GOOGLE_CLIENT_ID=YOUR_GOOGLE_OAuth_CLIENT_ID  # Must match backend
+```
+
+> Repeat the following steps for each frontend directory (`user`, `employee`, and `admin`) in a **separate terminal**.
+
+a. Navigate to a frontend directory:
+
+```bash
+# In a new terminal
+cd user
+```
+
+b. Install dependencies and run the development server:
+
+```bash
+npm install
+npm run dev
+```
+  <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+<h2 id="troubleshooting">🛠️ Troubleshooting</h2>
+
+- ⛔ Node version errors: check `node -v` (need v18+)
+- 🔐 Missing/incorrect .env: ensure `MONGODB_URL`, `JWT_SECRET`, optional third-party keys
+- 🗄️ MongoDB connection failed: allow IP in Atlas; verify user roles and connection string
+- 🔌 Port in use: change ports or kill process using `netstat -ano | findstr :8000`
+- 🌐 CORS errors: verify frontend origin is allowed in server CORS config
+
+ <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+
+## Issue Creation ✴
+
+Report bugs and issues or propose improvements through our GitHub repository's "Issues" tab.
+
+
